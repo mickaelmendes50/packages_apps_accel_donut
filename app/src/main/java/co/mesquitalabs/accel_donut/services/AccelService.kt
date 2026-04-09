@@ -9,7 +9,7 @@ import android.content.Intent
 import android.os.IBinder
 import android.os.RemoteException
 import androidx.core.app.NotificationCompat
-import co.mesquitalabs.accel_donut.IAccel
+import com.android.accel_donut.IAccel
 import java.util.Locale
 
 class AccelService : Service() {

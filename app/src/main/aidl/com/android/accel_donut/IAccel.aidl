@@ -1,4 +1,4 @@
-package co.mesquitalabs.accel_donut;
+package com.android.accel_donut;
 
 interface IAccel {
     float getAccelX();
